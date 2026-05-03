@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+
+<bookstore>
+    <book>
+        <title>HTML5</title>
+        <author>John</author>
+        <price>45</price>
+    </book>
+    <book>
+        <title>SQL</title>
+        <author>Alice</author>
+        <price>39</price>
+    </book>
+    <book>
+        <title>UI/UX</title>
+        <author>Sarah</author>
+        <price>55</price>
+    </book>
+</bookstore>

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="employees.xsl"?>
+
+<employees>
+    <employee>
+        <name>Ritesh</name>
+        <salary>50000</salary>
+    </employee>
+    <employee>
+        <name>Aman</name>
+        <salary>30000</salary>
+    </employee>
+    <employee>
+        <name>Priya</name>
+        <salary>70000</salary>
+    </employee>
+</employees>
